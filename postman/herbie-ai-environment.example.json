@@ -1,0 +1,36 @@
+{
+  "name": "Herbie AI (Example - No Secrets)",
+  "values": [
+    {
+      "key": "base_url",
+      "value": "https://frontend-production-8351.up.railway.app/api/v1",
+      "enabled": true
+    },
+    {
+      "key": "token_a",
+      "value": "<REPLACE_WITH_WORKSPACE_A_TOKEN>",
+      "enabled": true
+    },
+    {
+      "key": "token_b",
+      "value": "<REPLACE_WITH_WORKSPACE_B_TOKEN>",
+      "enabled": true
+    },
+    {
+      "key": "project_a_id",
+      "value": "",
+      "enabled": true
+    },
+    {
+      "key": "project_b_id",
+      "value": "",
+      "enabled": true
+    },
+    {
+      "key": "conversation_id",
+      "value": "",
+      "enabled": true
+    }
+  ],
+  "_postman_variable_scope": "environment"
+}
