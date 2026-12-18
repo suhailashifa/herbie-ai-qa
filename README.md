@@ -1,5 +1,4 @@
-# Herbie AI Workspace — QA Take-Home Assignment
-
+# Herbie AI Workspace — QA Task
 ## Scope & Overview
 This repository contains the test plan, exploratory test notes, Postman API collection (assumed routes), Playwright end-to-end automation suite, AI answer quality evaluation notes, and defect report for the **Herbie AI Workspace** (`https://frontend-production-8351.up.railway.app`).
 
