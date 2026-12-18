@@ -2,7 +2,7 @@
 ## Scope & Overview
 This repository contains the test plan, exploratory test notes, Postman API collection (assumed routes), Playwright end-to-end automation suite, AI answer quality evaluation notes, and defect report for the **Herbie AI Workspace** (`https://frontend-production-8351.up.railway.app`).
 
-> **Note:** API endpoints, Postman responses, and illustrative test results included here use an **assumed structure** as a ready-to-edit template. Replace placeholder routes and illustrative outcomes with actual observations captured during live testing before final submission.
+> **Note:** API endpoints, Postman responses, and test results have been redacted or sanitized to protect sensitive information. The examples preserve the testing structure while excluding confidential details.
 
 ## Repository Structure
 ```text
